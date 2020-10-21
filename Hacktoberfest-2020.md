@@ -62,7 +62,7 @@ You can sign up anytime between October 1 and October 31.
 
    12. Add common description and comments:  
    <br/>
-   <img src="https://github.com/WebLegends/Library/blob/main/hacktoberfest-wiki/pr2.png" height="400">
+   <img src="https://github.com/WebLegends/Library/blob/main/hacktoberfest-wiki/pr2.png">
 
    13. Add required labels to a PR:  
    <br/>
@@ -70,7 +70,7 @@ You can sign up anytime between October 1 and October 31.
 
    14. Check creation if everything ok:  
    <br/>
-   <img src="https://github.com/WebLegends/Library/blob/main/hacktoberfest-wiki/pr4.png" height="400">
+   <img src="https://github.com/WebLegends/Library/blob/main/hacktoberfest-wiki/pr4.png">
 
 
    ### After merging the PRs from admin and attaching the approved label the PRs will have to be reviewed in the next 14 days and after this, you will have a resolution about your PR.
