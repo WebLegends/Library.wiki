@@ -48,7 +48,7 @@ You can sign up anytime between October 1 and October 31.
 
    9. Commit your changes:  
    <br/>
-   <img src="https://github.com/WebLegends/Library/blob/main/hacktoberfest-wiki/status1.png" height="200">
+   <img src="https://github.com/WebLegends/Library/blob/main/hacktoberfest-wiki/commit.png" height="150">
 
    10. Push changes to a Github repossitory:  
    <br/>
