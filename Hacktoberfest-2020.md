@@ -28,10 +28,14 @@ You can sign up anytime between October 1 and October 31.
    3. Fork the repository for contribution, push the fork button and you will be navigated to a forked repository:  
    <br/>
    <img src="https://github.com/WebLegends/Library/blob/main/hacktoberfest-wiki/fork.png">
+<br/>
+   <img src="https://github.com/WebLegends/Library/blob/main/hacktoberfest-wiki/fork1.png">
 
 ***
 
    4. You may using a web interface, github cli or other tools working with Github or copy the path:  
+   <br/>
+   <img src="https://github.com/WebLegends/Library/blob/main/hacktoberfest-wiki/fork2.png">
    <br/>
    <img src="https://github.com/WebLegends/Library/blob/main/hacktoberfest-wiki/clone2.png">
 
